@@ -1,7 +1,7 @@
 # API Summary
 
 ## What is a REST API?
-[Write 2-3 sentences in YOUR OWN words. Cover: it lets programs talk to a server over HTTP, you request a URL (endpoint) with a method like GET, and the server replies with data, usually JSON.]
+A REST API lets programs talk to a server over the internet using normal web requests. I send a request to a URL (an endpoint) with a method like GET, and the server replies with data, usually in JSON format. Each URL points to one resource and every request stands on its own, which makes REST APIs easy to use from tools like curl.]
 
 ## HTTP Status Codes Observed
 - **200 OK**: the request succeeded and the server returned the data.

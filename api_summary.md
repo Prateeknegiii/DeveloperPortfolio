@@ -27,22 +27,6 @@ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.f
 
 `jq length` on the posts file counts the items in the top-level array (100 posts).
 
-curl https://api.github.com/users/prateeknegiii > API/github_profile.json
-  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
-                                 Dload  Upload  Total   Spent   Left   Speed
-100   1558 100   1558   0      0   4080      0                              0
-
-created_at}'
-{
-  "name": "Prateek Singh Negi",
-  "repos": 9,
-  "followers": 0,
-  "joined": "2026-05-16T09:37:59Z"
-}
-
-
-  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
-                                 Dload  Upload  Total   Spent   Left   Speed
-100  27520   0  27520   0      0 619.5k      0                              0
-
+ https://api.github.com/users/prateeknegiii > API/github_profile.json
+ 
 

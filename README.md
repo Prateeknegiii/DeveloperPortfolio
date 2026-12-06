@@ -18,9 +18,9 @@ Beginner Developer Ecosystem Portfolio for CS Fundamentals, by **Prateek Singh N
 
 ## Screenshots
 
-![Backup demo](Screenshots/backup_demo.png)
-![GitHub profile](Screenshots/github_profile.png)
-![LinkedIn profile](Screenshots/linkedin_profile.png)
+![Backup demo]("C:\Users\HP\OneDrive\Pictures\Screenshots\github_profile.png.png")
+![GitHub profile]("C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-06 130123.png")
+![LinkedIn profile]("C:\Users\HP\OneDrive\Pictures\Screenshots\linkedIn_profile.png.png")
 
 ## How to run
 ```bash

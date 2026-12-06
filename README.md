@@ -16,6 +16,11 @@ Beginner Developer Ecosystem Portfolio for CS Fundamentals, by **Prateek Singh N
 | [Portfolio/](Portfolio/) | Q4: Career layer | `resume.pdf`, `learning_roadmap.md` |
 | [Screenshots/](Screenshots/) | Evidence | Screenshots referenced below |
 
+## Screenshots
+
+![Backup demo](Screenshots/backup_demo.png)
+![GitHub profile](Screenshots/github_profile.png)
+![LinkedIn profile](Screenshots/linkedin_profile.png)
 
 ## How to run
 ```bash

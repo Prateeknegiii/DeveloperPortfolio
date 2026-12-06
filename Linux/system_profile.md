@@ -4,18 +4,18 @@ Author: Prateek Singh Negi | Roll No: 2601410073
 
 ## Hardware & OS Specifications
 
-> Fill the right-hand column using: `lscpu`, `free -h`, `lsblk`, `uname -a`, `cat /etc/os-release`
-
 | Component | Specification |
 |-----------|---------------|
-| CPU Model Name | [from `lscpu` -> "Model name"] |
-| CPU Cores | [from `lscpu` -> "CPU(s)"] |
-| Total RAM | [from `free -h` -> Mem total] |
-| Available RAM | [from `free -h` -> Mem available] |
-| Primary Storage Size | [from `lsblk` -> SIZE of main disk] |
-| Storage Type | [SSD or HDD; ROTA=0 in `lsblk -d -o NAME,ROTA` means SSD] |
-| Operating System | [from `/etc/os-release` -> PRETTY_NAME] |
-| Kernel Version | [from `uname -a` / `uname -r`] |
+| CPU Model Name | AMD Ryzen 7 7445HS w/ Radeon 740M Graphics |
+| CPU Cores | 6 cores / 12 threads (`lscpu` shows CPU(s): 12) |
+| Total RAM | 7.4 GiB (`free -h`; the part of the computer's RAM that WSL can use) |
+| Available RAM | 6.8 GiB (`free -h`, at the time of recording) |
+| Primary Storage Size | 512 GB (physical drive; `lsblk` shows Ubuntu's virtual disk `sdd` as 1T) |
+| Storage Type | SSD (`lsblk` shows ROTA 1 only because WSL virtualises the disk) |
+| Operating System | Ubuntu 26.04.1 LTS (running on WSL2) |
+| Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
+
+> **Note:** These values were captured inside Ubuntu on WSL2 (Windows Subsystem for Linux). `free -h` shows only the memory WSL may use, and `lsblk` shows WSL's virtual disks, which report ROTA 1 here; the physical 512 GB drive is an SSD, as shown in Windows Task Manager.
 
 ## Binary Number Representation
 
